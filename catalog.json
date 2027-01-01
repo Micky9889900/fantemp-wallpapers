@@ -1,0 +1,569 @@
+[
+  {
+    "id": "wp_01",
+    "title": "RGB Battlestation",
+    "category": "Gaming Setups",
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_01.webp"
+  },
+  {
+    "id": "wp_02",
+    "title": "Rainy Neon Megacity",
+    "category": "Cyberpunk City",
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_02.webp"
+  },
+  {
+    "id": "wp_03",
+    "title": "Cyber Samurai Mech",
+    "category": "Cyber Warriors & Mechs",
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_03.webp"
+  },
+  {
+    "id": "wp_04",
+    "title": "Midnight Cyber Hypercar",
+    "category": "Neon Supercars",
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_04.webp"
+  },
+  {
+    "id": "wp_05",
+    "title": "Outrun Sunset Grid",
+    "category": "Synthwave",
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_05.webp"
+  },
+  {
+    "id": "wp_06",
+    "title": "Dark Chrome Cooling Core",
+    "category": "Neon Fans",
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_06.webp"
+  },
+  {
+    "id": "wp_07",
+    "title": "Cyan-Magenta Nebula",
+    "category": "Nebula",
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_07.webp"
+  },
+  {
+    "id": "wp_08",
+    "title": "AMOLED Eclipse Horizon",
+    "category": "Dark AMOLED",
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_08.webp"
+  },
+  {
+    "id": "wp_09",
+    "title": "Quantum AI Core",
+    "category": "Robots & AI Cores",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_09.webp"
+  },
+  {
+    "id": "wp_10",
+    "title": "Neon Esports Arena",
+    "category": "Esports Neon",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_10.webp"
+  },
+  {
+    "id": "wp_11",
+    "title": "Matrix Code Corridor",
+    "category": "Hacker & Matrix",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_11.webp"
+  },
+  {
+    "id": "wp_12",
+    "title": "Orbital Cockpit HUD",
+    "category": "Sci-Fi HUD",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_12.webp"
+  },
+  {
+    "id": "wp_13",
+    "title": "Chromatic Cyber Glitch",
+    "category": "Glitch Art",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_13.webp"
+  },
+  {
+    "id": "wp_14",
+    "title": "Sub-Zero Ice Cavern",
+    "category": "Ice & Frost",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_14.webp"
+  },
+  {
+    "id": "wp_15",
+    "title": "Neon Circuit Labyrinth",
+    "category": "Circuit Maze",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_15.webp"
+  },
+  {
+    "id": "wp_16",
+    "title": "Liquid Glass Ribbons",
+    "category": "Liquid Glass",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_16.webp"
+  },
+  {
+    "id": "wp_17",
+    "title": "Hologram Pro Controller",
+    "category": "Gaming Setups",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_17.webp"
+  },
+  {
+    "id": "wp_18",
+    "title": "Cyberpunk Storm Skyline",
+    "category": "Cyberpunk City",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_18.webp"
+  },
+  {
+    "id": "wp_19",
+    "title": "Heavy Assault Titan",
+    "category": "Cyber Warriors & Mechs",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_19.webp"
+  },
+  {
+    "id": "wp_20",
+    "title": "Ultraviolet Drift Coupe",
+    "category": "Neon Supercars",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_20.webp"
+  },
+  {
+    "id": "wp_21",
+    "title": "Plasma Blade Sentinel",
+    "category": "Cyber Warriors & Mechs",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_21.webp"
+  },
+  {
+    "id": "wp_22",
+    "title": "Laser Pyramid Highway",
+    "category": "Synthwave",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_22.webp"
+  },
+  {
+    "id": "wp_23",
+    "title": "Chrome Android Neural",
+    "category": "Robots & AI Cores",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_23.webp"
+  },
+  {
+    "id": "wp_24",
+    "title": "Plasma Esports Headset",
+    "category": "Esports Neon",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_24.webp"
+  },
+  {
+    "id": "wp_25",
+    "title": "Crimson Pro Rig",
+    "category": "Gaming Setups",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_25.webp"
+  },
+  {
+    "id": "wp_26",
+    "title": "Emerald Battlestation",
+    "category": "Gaming Setups",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_26.webp"
+  },
+  {
+    "id": "wp_27",
+    "title": "AMOLED Controller Glow",
+    "category": "Gaming Setups",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_27.webp"
+  },
+  {
+    "id": "wp_28",
+    "title": "Cyber Desk Macro",
+    "category": "Gaming Setups",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_28.webp"
+  },
+  {
+    "id": "wp_29",
+    "title": "Emerald Cyber Alley",
+    "category": "Cyberpunk City",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_29.webp"
+  },
+  {
+    "id": "wp_30",
+    "title": "Blade Midnight Rain",
+    "category": "Cyberpunk City",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_30.webp"
+  },
+  {
+    "id": "wp_31",
+    "title": "Ultraviolet Skyline",
+    "category": "Cyberpunk City",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_31.webp"
+  },
+  {
+    "id": "wp_32",
+    "title": "Glitch Megacity",
+    "category": "Cyberpunk City",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_32.webp"
+  },
+  {
+    "id": "wp_33",
+    "title": "Golden Cyber Tower",
+    "category": "Cyberpunk City",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_33.webp"
+  },
+  {
+    "id": "wp_34",
+    "title": "Crimson Ronin",
+    "category": "Cyber Warriors & Mechs",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_34.webp"
+  },
+  {
+    "id": "wp_35",
+    "title": "Arctic Mech Unit",
+    "category": "Cyber Warriors & Mechs",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_35.webp"
+  },
+  {
+    "id": "wp_36",
+    "title": "Stealth Shadow Sentinel",
+    "category": "Cyber Warriors & Mechs",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_36.webp"
+  },
+  {
+    "id": "wp_37",
+    "title": "Plasma Titan HUD",
+    "category": "Cyber Warriors & Mechs",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_37.webp"
+  },
+  {
+    "id": "wp_38",
+    "title": "Cyber Ronin Glitch",
+    "category": "Cyber Warriors & Mechs",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_38.webp"
+  },
+  {
+    "id": "wp_39",
+    "title": "Cyan Binary Vault",
+    "category": "Hacker & Matrix",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_39.webp"
+  },
+  {
+    "id": "wp_40",
+    "title": "Crimson Firewall Breach",
+    "category": "Hacker & Matrix",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_40.webp"
+  },
+  {
+    "id": "wp_41",
+    "title": "AMOLED Code Stream",
+    "category": "Hacker & Matrix",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_41.webp"
+  },
+  {
+    "id": "wp_42",
+    "title": "Quantum Matrix Mirror",
+    "category": "Hacker & Matrix",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_42.webp"
+  },
+  {
+    "id": "wp_43",
+    "title": "Electric Cyan Outrun",
+    "category": "Synthwave",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_43.webp"
+  },
+  {
+    "id": "wp_44",
+    "title": "Midnight Laser Grid",
+    "category": "Synthwave",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_44.webp"
+  },
+  {
+    "id": "wp_45",
+    "title": "Vaporwave Sunset",
+    "category": "Synthwave",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_45.webp"
+  },
+  {
+    "id": "wp_46",
+    "title": "Retro Glitch Horizon",
+    "category": "Synthwave",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_46.webp"
+  },
+  {
+    "id": "wp_47",
+    "title": "Hyper Arena Gold",
+    "category": "Esports Neon",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_47.webp"
+  },
+  {
+    "id": "wp_48",
+    "title": "Crimson Pro Stage",
+    "category": "Esports Neon",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_48.webp"
+  },
+  {
+    "id": "wp_49",
+    "title": "AMOLED Pro Headset",
+    "category": "Esports Neon",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_49.webp"
+  },
+  {
+    "id": "wp_50",
+    "title": "Esports Pulse HUD",
+    "category": "Esports Neon",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_50.webp"
+  },
+  {
+    "id": "wp_51",
+    "title": "Magenta Tactical HUD",
+    "category": "Sci-Fi HUD",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_51.webp"
+  },
+  {
+    "id": "wp_52",
+    "title": "Emerald Radar Grid",
+    "category": "Sci-Fi HUD",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_52.webp"
+  },
+  {
+    "id": "wp_53",
+    "title": "AMOLED Telemetry Core",
+    "category": "Sci-Fi HUD",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_53.webp"
+  },
+  {
+    "id": "wp_54",
+    "title": "Deep Space Compass",
+    "category": "Sci-Fi HUD",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_54.webp"
+  },
+  {
+    "id": "wp_55",
+    "title": "Emerald Carbon Racer",
+    "category": "Neon Supercars",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_55.webp"
+  },
+  {
+    "id": "wp_56",
+    "title": "Crimson Tunnel Drift",
+    "category": "Neon Supercars",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_56.webp"
+  },
+  {
+    "id": "wp_57",
+    "title": "AMOLED Stealth Coupe",
+    "category": "Neon Supercars",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_57.webp"
+  },
+  {
+    "id": "wp_58",
+    "title": "Hypercar Glitch Boost",
+    "category": "Neon Supercars",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_58.webp"
+  },
+  {
+    "id": "wp_59",
+    "title": "Crimson Neural Sphere",
+    "category": "Robots & AI Cores",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_59.webp"
+  },
+  {
+    "id": "wp_60",
+    "title": "Emerald AI Reactor",
+    "category": "Robots & AI Cores",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_60.webp"
+  },
+  {
+    "id": "wp_61",
+    "title": "AMOLED Cyber Android",
+    "category": "Robots & AI Cores",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_61.webp"
+  },
+  {
+    "id": "wp_62",
+    "title": "Android Telemetry HUD",
+    "category": "Robots & AI Cores",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_62.webp"
+  },
+  {
+    "id": "wp_63",
+    "title": "Ultraviolet VHS Tear",
+    "category": "Glitch Art",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_63.webp"
+  },
+  {
+    "id": "wp_64",
+    "title": "Acid Cyber Signal",
+    "category": "Glitch Art",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_64.webp"
+  },
+  {
+    "id": "wp_65",
+    "title": "AMOLED Prism Shatter",
+    "category": "Glitch Art",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_65.webp"
+  },
+  {
+    "id": "wp_66",
+    "title": "Mirrored Datamosh",
+    "category": "Glitch Art",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_66.webp"
+  },
+  {
+    "id": "wp_67",
+    "title": "Cryo Cyan Turbine",
+    "category": "Neon Fans",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_67.webp"
+  },
+  {
+    "id": "wp_68",
+    "title": "AMOLED Gunmetal Fan",
+    "category": "Neon Fans",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_68.webp"
+  },
+  {
+    "id": "wp_69",
+    "title": "Hyper Violet Rotor",
+    "category": "Neon Fans",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_69.webp"
+  },
+  {
+    "id": "wp_70",
+    "title": "Thermal Fan HUD",
+    "category": "Neon Fans",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_70.webp"
+  },
+  {
+    "id": "wp_71",
+    "title": "Violet Glacial Spire",
+    "category": "Ice & Frost",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_71.webp"
+  },
+  {
+    "id": "wp_72",
+    "title": "AMOLED Frost Shards",
+    "category": "Ice & Frost",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_72.webp"
+  },
+  {
+    "id": "wp_73",
+    "title": "Crystal Prism Mirror",
+    "category": "Ice & Frost",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_73.webp"
+  },
+  {
+    "id": "wp_74",
+    "title": "Emerald PCB Grid",
+    "category": "Circuit Maze",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_74.webp"
+  },
+  {
+    "id": "wp_75",
+    "title": "Gold-Cyan Microchip",
+    "category": "Circuit Maze",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_75.webp"
+  },
+  {
+    "id": "wp_76",
+    "title": "AMOLED Circuit Core",
+    "category": "Circuit Maze",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_76.webp"
+  },
+  {
+    "id": "wp_77",
+    "title": "Emerald Supernova",
+    "category": "Galaxy",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_77.webp"
+  },
+  {
+    "id": "wp_78",
+    "title": "AMOLED Spiral Core",
+    "category": "Galaxy",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_78.webp"
+  },
+  {
+    "id": "wp_79",
+    "title": "Iridescent Prism Wave",
+    "category": "Liquid Glass",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_79.webp"
+  },
+  {
+    "id": "wp_80",
+    "title": "Abstract Glass Mirror",
+    "category": "Abstract 3D",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_80.webp"
+  },
+  {
+    "id": "wp_81",
+    "title": "AMOLED Cyber Ring",
+    "category": "Dark AMOLED",
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_81.webp"
+  }
+]
