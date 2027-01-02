@@ -1,569 +1,4194 @@
 [
   {
-    "id": "wp_01",
-    "title": "RGB Battlestation",
-    "category": "Gaming Setups",
-    "isFree": true,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_01.webp"
-  },
-  {
     "id": "wp_02",
     "title": "Rainy Neon Megacity",
-    "category": "Cyberpunk City",
+    "category": "cyber",
+    "isNew": false,
     "isFree": true,
     "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_02.webp"
   },
   {
-    "id": "wp_03",
-    "title": "Cyber Samurai Mech",
-    "category": "Cyber Warriors & Mechs",
+    "id": "wp_18",
+    "title": "Cyberpunk Storm Skyline",
+    "category": "cyber",
+    "isNew": false,
     "isFree": true,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_03.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_18.webp"
   },
   {
-    "id": "wp_04",
-    "title": "Midnight Cyber Hypercar",
-    "category": "Neon Supercars",
-    "isFree": true,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_04.webp"
-  },
-  {
-    "id": "wp_05",
-    "title": "Outrun Sunset Grid",
-    "category": "Synthwave",
-    "isFree": true,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_05.webp"
-  },
-  {
-    "id": "wp_06",
-    "title": "Dark Chrome Cooling Core",
-    "category": "Neon Fans",
-    "isFree": true,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_06.webp"
-  },
-  {
-    "id": "wp_07",
-    "title": "Cyan-Magenta Nebula",
-    "category": "Nebula",
-    "isFree": true,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_07.webp"
-  },
-  {
-    "id": "wp_08",
-    "title": "AMOLED Eclipse Horizon",
-    "category": "Dark AMOLED",
-    "isFree": true,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_08.webp"
-  },
-  {
-    "id": "wp_09",
-    "title": "Quantum AI Core",
-    "category": "Robots & AI Cores",
+    "id": "cyber_01",
+    "title": "Cyber City 01",
+    "category": "cyber",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_09.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_01.webp"
+  },
+  {
+    "id": "cyber_02",
+    "title": "Cyber City 02",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_02.webp"
+  },
+  {
+    "id": "cyber_03",
+    "title": "Cyber City 03",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_03.webp"
+  },
+  {
+    "id": "cyber_04",
+    "title": "Cyber City 04",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_04.webp"
+  },
+  {
+    "id": "cyber_05",
+    "title": "Cyber City 05",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_05.webp"
+  },
+  {
+    "id": "cyber_06",
+    "title": "Cyber City 06",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_06.webp"
+  },
+  {
+    "id": "cyber_07",
+    "title": "Cyber City 07",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_07.webp"
+  },
+  {
+    "id": "cyber_08",
+    "title": "Cyber City 08",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_08.webp"
+  },
+  {
+    "id": "cyber_09",
+    "title": "Cyber City 09",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_09.webp"
+  },
+  {
+    "id": "cyber_10",
+    "title": "Cyber City 10",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_10.webp"
+  },
+  {
+    "id": "cyber_11",
+    "title": "Cyber City 11",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_11.webp"
+  },
+  {
+    "id": "cyber_12",
+    "title": "Cyber City 12",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_12.webp"
+  },
+  {
+    "id": "cyber_13",
+    "title": "Cyber City 13",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_13.webp"
+  },
+  {
+    "id": "cyber_14",
+    "title": "Cyber City 14",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_14.webp"
+  },
+  {
+    "id": "cyber_15",
+    "title": "Cyber City 15",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_15.webp"
+  },
+  {
+    "id": "cyber_16",
+    "title": "Cyber City 16",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_16.webp"
+  },
+  {
+    "id": "cyber_17",
+    "title": "Cyber City 17",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_17.webp"
+  },
+  {
+    "id": "cyber_18",
+    "title": "Cyber City 18",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_18.webp"
+  },
+  {
+    "id": "cyber_19",
+    "title": "Cyber City 19",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_19.webp"
+  },
+  {
+    "id": "cyber_20",
+    "title": "Cyber City 20",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_20.webp"
+  },
+  {
+    "id": "cyber_21",
+    "title": "Cyber City 21",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_21.webp"
+  },
+  {
+    "id": "cyber_22",
+    "title": "Cyber City 22",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_22.webp"
+  },
+  {
+    "id": "cyber_23",
+    "title": "Cyber City 23",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_23.webp"
+  },
+  {
+    "id": "cyber_24",
+    "title": "Cyber City 24",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_24.webp"
+  },
+  {
+    "id": "cyber_25",
+    "title": "Cyber City 25",
+    "category": "cyber",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/cyber_25.webp"
+  },
+  {
+    "id": "wp_01",
+    "title": "RGB Battlestation",
+    "category": "gaming",
+    "isNew": false,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_01.webp"
   },
   {
     "id": "wp_10",
     "title": "Neon Esports Arena",
-    "category": "Esports Neon",
-    "isFree": false,
+    "category": "gaming",
+    "isNew": false,
+    "isFree": true,
     "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_10.webp"
-  },
-  {
-    "id": "wp_11",
-    "title": "Matrix Code Corridor",
-    "category": "Hacker & Matrix",
-    "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_11.webp"
-  },
-  {
-    "id": "wp_12",
-    "title": "Orbital Cockpit HUD",
-    "category": "Sci-Fi HUD",
-    "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_12.webp"
-  },
-  {
-    "id": "wp_13",
-    "title": "Chromatic Cyber Glitch",
-    "category": "Glitch Art",
-    "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_13.webp"
-  },
-  {
-    "id": "wp_14",
-    "title": "Sub-Zero Ice Cavern",
-    "category": "Ice & Frost",
-    "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_14.webp"
-  },
-  {
-    "id": "wp_15",
-    "title": "Neon Circuit Labyrinth",
-    "category": "Circuit Maze",
-    "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_15.webp"
-  },
-  {
-    "id": "wp_16",
-    "title": "Liquid Glass Ribbons",
-    "category": "Liquid Glass",
-    "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_16.webp"
   },
   {
     "id": "wp_17",
     "title": "Hologram Pro Controller",
-    "category": "Gaming Setups",
+    "category": "gaming",
+    "isNew": false,
     "isFree": false,
     "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_17.webp"
   },
   {
-    "id": "wp_18",
-    "title": "Cyberpunk Storm Skyline",
-    "category": "Cyberpunk City",
-    "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_18.webp"
-  },
-  {
-    "id": "wp_19",
-    "title": "Heavy Assault Titan",
-    "category": "Cyber Warriors & Mechs",
-    "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_19.webp"
-  },
-  {
-    "id": "wp_20",
-    "title": "Ultraviolet Drift Coupe",
-    "category": "Neon Supercars",
-    "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_20.webp"
-  },
-  {
-    "id": "wp_21",
-    "title": "Plasma Blade Sentinel",
-    "category": "Cyber Warriors & Mechs",
-    "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_21.webp"
-  },
-  {
-    "id": "wp_22",
-    "title": "Laser Pyramid Highway",
-    "category": "Synthwave",
-    "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_22.webp"
-  },
-  {
-    "id": "wp_23",
-    "title": "Chrome Android Neural",
-    "category": "Robots & AI Cores",
-    "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_23.webp"
-  },
-  {
     "id": "wp_24",
     "title": "Plasma Esports Headset",
-    "category": "Esports Neon",
+    "category": "gaming",
+    "isNew": false,
     "isFree": false,
     "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_24.webp"
   },
   {
-    "id": "wp_25",
-    "title": "Crimson Pro Rig",
-    "category": "Gaming Setups",
+    "id": "gaming_01",
+    "title": "Gaming Setup 01",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_25.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_01.webp"
   },
   {
-    "id": "wp_26",
-    "title": "Emerald Battlestation",
-    "category": "Gaming Setups",
+    "id": "gaming_02",
+    "title": "Gaming Setup 02",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_26.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_02.webp"
   },
   {
-    "id": "wp_27",
-    "title": "AMOLED Controller Glow",
-    "category": "Gaming Setups",
+    "id": "gaming_03",
+    "title": "Gaming Setup 03",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_27.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_03.webp"
   },
   {
-    "id": "wp_28",
-    "title": "Cyber Desk Macro",
-    "category": "Gaming Setups",
+    "id": "gaming_04",
+    "title": "Gaming Setup 04",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_28.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_04.webp"
   },
   {
-    "id": "wp_29",
-    "title": "Emerald Cyber Alley",
-    "category": "Cyberpunk City",
+    "id": "gaming_05",
+    "title": "Gaming Setup 05",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_29.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_05.webp"
   },
   {
-    "id": "wp_30",
-    "title": "Blade Midnight Rain",
-    "category": "Cyberpunk City",
+    "id": "gaming_06",
+    "title": "Gaming Setup 06",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_30.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_06.webp"
   },
   {
-    "id": "wp_31",
-    "title": "Ultraviolet Skyline",
-    "category": "Cyberpunk City",
+    "id": "gaming_07",
+    "title": "Gaming Setup 07",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_31.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_07.webp"
   },
   {
-    "id": "wp_32",
-    "title": "Glitch Megacity",
-    "category": "Cyberpunk City",
+    "id": "gaming_08",
+    "title": "Gaming Setup 08",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_32.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_08.webp"
   },
   {
-    "id": "wp_33",
-    "title": "Golden Cyber Tower",
-    "category": "Cyberpunk City",
+    "id": "gaming_09",
+    "title": "Gaming Setup 09",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_33.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_09.webp"
   },
   {
-    "id": "wp_34",
-    "title": "Crimson Ronin",
-    "category": "Cyber Warriors & Mechs",
+    "id": "gaming_10",
+    "title": "Gaming Setup 10",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_34.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_10.webp"
   },
   {
-    "id": "wp_35",
-    "title": "Arctic Mech Unit",
-    "category": "Cyber Warriors & Mechs",
+    "id": "gaming_11",
+    "title": "Gaming Setup 11",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_35.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_11.webp"
   },
   {
-    "id": "wp_36",
-    "title": "Stealth Shadow Sentinel",
-    "category": "Cyber Warriors & Mechs",
+    "id": "gaming_12",
+    "title": "Gaming Setup 12",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_36.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_12.webp"
   },
   {
-    "id": "wp_37",
-    "title": "Plasma Titan HUD",
-    "category": "Cyber Warriors & Mechs",
+    "id": "gaming_13",
+    "title": "Gaming Setup 13",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_37.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_13.webp"
   },
   {
-    "id": "wp_38",
-    "title": "Cyber Ronin Glitch",
-    "category": "Cyber Warriors & Mechs",
+    "id": "gaming_14",
+    "title": "Gaming Setup 14",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_38.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_14.webp"
   },
   {
-    "id": "wp_39",
-    "title": "Cyan Binary Vault",
-    "category": "Hacker & Matrix",
+    "id": "gaming_15",
+    "title": "Gaming Setup 15",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_39.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_15.webp"
   },
   {
-    "id": "wp_40",
-    "title": "Crimson Firewall Breach",
-    "category": "Hacker & Matrix",
+    "id": "gaming_16",
+    "title": "Gaming Setup 16",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_40.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_16.webp"
   },
   {
-    "id": "wp_41",
-    "title": "AMOLED Code Stream",
-    "category": "Hacker & Matrix",
+    "id": "gaming_17",
+    "title": "Gaming Setup 17",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_41.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_17.webp"
   },
   {
-    "id": "wp_42",
-    "title": "Quantum Matrix Mirror",
-    "category": "Hacker & Matrix",
+    "id": "gaming_18",
+    "title": "Gaming Setup 18",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_42.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_18.webp"
   },
   {
-    "id": "wp_43",
-    "title": "Electric Cyan Outrun",
-    "category": "Synthwave",
+    "id": "gaming_19",
+    "title": "Gaming Setup 19",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_43.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_19.webp"
   },
   {
-    "id": "wp_44",
-    "title": "Midnight Laser Grid",
-    "category": "Synthwave",
+    "id": "gaming_20",
+    "title": "Gaming Setup 20",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_44.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_20.webp"
   },
   {
-    "id": "wp_45",
-    "title": "Vaporwave Sunset",
-    "category": "Synthwave",
+    "id": "gaming_21",
+    "title": "Gaming Setup 21",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_45.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_21.webp"
   },
   {
-    "id": "wp_46",
-    "title": "Retro Glitch Horizon",
-    "category": "Synthwave",
+    "id": "gaming_22",
+    "title": "Gaming Setup 22",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_46.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_22.webp"
   },
   {
-    "id": "wp_47",
-    "title": "Hyper Arena Gold",
-    "category": "Esports Neon",
+    "id": "gaming_23",
+    "title": "Gaming Setup 23",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_47.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_23.webp"
   },
   {
-    "id": "wp_48",
-    "title": "Crimson Pro Stage",
-    "category": "Esports Neon",
+    "id": "gaming_24",
+    "title": "Gaming Setup 24",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_48.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_24.webp"
   },
   {
-    "id": "wp_49",
-    "title": "AMOLED Pro Headset",
-    "category": "Esports Neon",
+    "id": "gaming_25",
+    "title": "Gaming Setup 25",
+    "category": "gaming",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_49.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gaming_25.webp"
   },
   {
-    "id": "wp_50",
-    "title": "Esports Pulse HUD",
-    "category": "Esports Neon",
-    "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_50.webp"
+    "id": "wp_06",
+    "title": "Dark Chrome Cooling Core",
+    "category": "fan",
+    "isNew": false,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_06.webp"
   },
   {
-    "id": "wp_51",
-    "title": "Magenta Tactical HUD",
-    "category": "Sci-Fi HUD",
-    "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_51.webp"
+    "id": "fan_01",
+    "title": "Neon Fan 01",
+    "category": "fan",
+    "isNew": true,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_01.webp"
   },
   {
-    "id": "wp_52",
-    "title": "Emerald Radar Grid",
-    "category": "Sci-Fi HUD",
+    "id": "fan_02",
+    "title": "Neon Fan 02",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_52.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_02.webp"
   },
   {
-    "id": "wp_53",
-    "title": "AMOLED Telemetry Core",
-    "category": "Sci-Fi HUD",
+    "id": "fan_03",
+    "title": "Neon Fan 03",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_53.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_03.webp"
   },
   {
-    "id": "wp_54",
-    "title": "Deep Space Compass",
-    "category": "Sci-Fi HUD",
+    "id": "fan_04",
+    "title": "Neon Fan 04",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_54.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_04.webp"
   },
   {
-    "id": "wp_55",
-    "title": "Emerald Carbon Racer",
-    "category": "Neon Supercars",
+    "id": "fan_05",
+    "title": "Neon Fan 05",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_55.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_05.webp"
   },
   {
-    "id": "wp_56",
-    "title": "Crimson Tunnel Drift",
-    "category": "Neon Supercars",
+    "id": "fan_06",
+    "title": "Neon Fan 06",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_56.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_06.webp"
   },
   {
-    "id": "wp_57",
-    "title": "AMOLED Stealth Coupe",
-    "category": "Neon Supercars",
+    "id": "fan_07",
+    "title": "Neon Fan 07",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_57.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_07.webp"
   },
   {
-    "id": "wp_58",
-    "title": "Hypercar Glitch Boost",
-    "category": "Neon Supercars",
+    "id": "fan_08",
+    "title": "Neon Fan 08",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_58.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_08.webp"
   },
   {
-    "id": "wp_59",
-    "title": "Crimson Neural Sphere",
-    "category": "Robots & AI Cores",
+    "id": "fan_09",
+    "title": "Neon Fan 09",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_59.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_09.webp"
   },
   {
-    "id": "wp_60",
-    "title": "Emerald AI Reactor",
-    "category": "Robots & AI Cores",
+    "id": "fan_10",
+    "title": "Neon Fan 10",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_60.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_10.webp"
   },
   {
-    "id": "wp_61",
-    "title": "AMOLED Cyber Android",
-    "category": "Robots & AI Cores",
+    "id": "fan_11",
+    "title": "Neon Fan 11",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_61.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_11.webp"
   },
   {
-    "id": "wp_62",
-    "title": "Android Telemetry HUD",
-    "category": "Robots & AI Cores",
+    "id": "fan_12",
+    "title": "Neon Fan 12",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_62.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_12.webp"
   },
   {
-    "id": "wp_63",
-    "title": "Ultraviolet VHS Tear",
-    "category": "Glitch Art",
+    "id": "fan_13",
+    "title": "Neon Fan 13",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_63.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_13.webp"
   },
   {
-    "id": "wp_64",
-    "title": "Acid Cyber Signal",
-    "category": "Glitch Art",
+    "id": "fan_14",
+    "title": "Neon Fan 14",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_64.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_14.webp"
   },
   {
-    "id": "wp_65",
-    "title": "AMOLED Prism Shatter",
-    "category": "Glitch Art",
+    "id": "fan_15",
+    "title": "Neon Fan 15",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_65.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_15.webp"
   },
   {
-    "id": "wp_66",
-    "title": "Mirrored Datamosh",
-    "category": "Glitch Art",
+    "id": "fan_16",
+    "title": "Neon Fan 16",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_66.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_16.webp"
   },
   {
-    "id": "wp_67",
-    "title": "Cryo Cyan Turbine",
-    "category": "Neon Fans",
+    "id": "fan_17",
+    "title": "Neon Fan 17",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_67.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_17.webp"
   },
   {
-    "id": "wp_68",
-    "title": "AMOLED Gunmetal Fan",
-    "category": "Neon Fans",
+    "id": "fan_18",
+    "title": "Neon Fan 18",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_68.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_18.webp"
   },
   {
-    "id": "wp_69",
-    "title": "Hyper Violet Rotor",
-    "category": "Neon Fans",
+    "id": "fan_19",
+    "title": "Neon Fan 19",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_69.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_19.webp"
   },
   {
-    "id": "wp_70",
-    "title": "Thermal Fan HUD",
-    "category": "Neon Fans",
+    "id": "fan_20",
+    "title": "Neon Fan 20",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_70.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_20.webp"
   },
   {
-    "id": "wp_71",
-    "title": "Violet Glacial Spire",
-    "category": "Ice & Frost",
+    "id": "fan_21",
+    "title": "Neon Fan 21",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_71.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_21.webp"
   },
   {
-    "id": "wp_72",
-    "title": "AMOLED Frost Shards",
-    "category": "Ice & Frost",
+    "id": "fan_22",
+    "title": "Neon Fan 22",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_72.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_22.webp"
   },
   {
-    "id": "wp_73",
-    "title": "Crystal Prism Mirror",
-    "category": "Ice & Frost",
+    "id": "fan_23",
+    "title": "Neon Fan 23",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_73.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_23.webp"
   },
   {
-    "id": "wp_74",
-    "title": "Emerald PCB Grid",
-    "category": "Circuit Maze",
+    "id": "fan_24",
+    "title": "Neon Fan 24",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_74.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_24.webp"
   },
   {
-    "id": "wp_75",
-    "title": "Gold-Cyan Microchip",
-    "category": "Circuit Maze",
+    "id": "fan_25",
+    "title": "Neon Fan 25",
+    "category": "fan",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_75.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fan_25.webp"
   },
   {
-    "id": "wp_76",
-    "title": "AMOLED Circuit Core",
-    "category": "Circuit Maze",
-    "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_76.webp"
+    "id": "wp_12",
+    "title": "Orbital Cockpit HUD",
+    "category": "circuit",
+    "isNew": false,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_12.webp"
   },
   {
-    "id": "wp_77",
-    "title": "Emerald Supernova",
-    "category": "Galaxy",
-    "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_77.webp"
+    "id": "wp_15",
+    "title": "Neon Circuit Labyrinth",
+    "category": "circuit",
+    "isNew": false,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_15.webp"
   },
   {
-    "id": "wp_78",
-    "title": "AMOLED Spiral Core",
-    "category": "Galaxy",
+    "id": "circuit_01",
+    "title": "Circuit Tech 01",
+    "category": "circuit",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_78.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_01.webp"
   },
   {
-    "id": "wp_79",
-    "title": "Iridescent Prism Wave",
-    "category": "Liquid Glass",
+    "id": "circuit_02",
+    "title": "Circuit Tech 02",
+    "category": "circuit",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_79.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_02.webp"
   },
   {
-    "id": "wp_80",
-    "title": "Abstract Glass Mirror",
-    "category": "Abstract 3D",
+    "id": "circuit_03",
+    "title": "Circuit Tech 03",
+    "category": "circuit",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_80.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_03.webp"
   },
   {
-    "id": "wp_81",
-    "title": "AMOLED Cyber Ring",
-    "category": "Dark AMOLED",
+    "id": "circuit_04",
+    "title": "Circuit Tech 04",
+    "category": "circuit",
+    "isNew": true,
     "isFree": false,
-    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_81.webp"
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_04.webp"
+  },
+  {
+    "id": "circuit_05",
+    "title": "Circuit Tech 05",
+    "category": "circuit",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_05.webp"
+  },
+  {
+    "id": "circuit_06",
+    "title": "Circuit Tech 06",
+    "category": "circuit",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_06.webp"
+  },
+  {
+    "id": "circuit_07",
+    "title": "Circuit Tech 07",
+    "category": "circuit",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_07.webp"
+  },
+  {
+    "id": "circuit_08",
+    "title": "Circuit Tech 08",
+    "category": "circuit",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_08.webp"
+  },
+  {
+    "id": "circuit_09",
+    "title": "Circuit Tech 09",
+    "category": "circuit",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_09.webp"
+  },
+  {
+    "id": "circuit_10",
+    "title": "Circuit Tech 10",
+    "category": "circuit",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_10.webp"
+  },
+  {
+    "id": "circuit_11",
+    "title": "Circuit Tech 11",
+    "category": "circuit",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_11.webp"
+  },
+  {
+    "id": "circuit_12",
+    "title": "Circuit Tech 12",
+    "category": "circuit",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_12.webp"
+  },
+  {
+    "id": "circuit_13",
+    "title": "Circuit Tech 13",
+    "category": "circuit",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_13.webp"
+  },
+  {
+    "id": "circuit_14",
+    "title": "Circuit Tech 14",
+    "category": "circuit",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_14.webp"
+  },
+  {
+    "id": "circuit_15",
+    "title": "Circuit Tech 15",
+    "category": "circuit",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_15.webp"
+  },
+  {
+    "id": "circuit_16",
+    "title": "Circuit Tech 16",
+    "category": "circuit",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_16.webp"
+  },
+  {
+    "id": "circuit_17",
+    "title": "Circuit Tech 17",
+    "category": "circuit",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_17.webp"
+  },
+  {
+    "id": "circuit_18",
+    "title": "Circuit Tech 18",
+    "category": "circuit",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_18.webp"
+  },
+  {
+    "id": "circuit_19",
+    "title": "Circuit Tech 19",
+    "category": "circuit",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_19.webp"
+  },
+  {
+    "id": "circuit_20",
+    "title": "Circuit Tech 20",
+    "category": "circuit",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_20.webp"
+  },
+  {
+    "id": "circuit_21",
+    "title": "Circuit Tech 21",
+    "category": "circuit",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_21.webp"
+  },
+  {
+    "id": "circuit_22",
+    "title": "Circuit Tech 22",
+    "category": "circuit",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_22.webp"
+  },
+  {
+    "id": "circuit_23",
+    "title": "Circuit Tech 23",
+    "category": "circuit",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_23.webp"
+  },
+  {
+    "id": "circuit_24",
+    "title": "Circuit Tech 24",
+    "category": "circuit",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_24.webp"
+  },
+  {
+    "id": "circuit_25",
+    "title": "Circuit Tech 25",
+    "category": "circuit",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/circuit_25.webp"
+  },
+  {
+    "id": "fireice_01",
+    "title": "Fire & Ice 01",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_01.webp"
+  },
+  {
+    "id": "fireice_02",
+    "title": "Fire & Ice 02",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_02.webp"
+  },
+  {
+    "id": "fireice_03",
+    "title": "Fire & Ice 03",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_03.webp"
+  },
+  {
+    "id": "fireice_04",
+    "title": "Fire & Ice 04",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_04.webp"
+  },
+  {
+    "id": "fireice_05",
+    "title": "Fire & Ice 05",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_05.webp"
+  },
+  {
+    "id": "fireice_06",
+    "title": "Fire & Ice 06",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_06.webp"
+  },
+  {
+    "id": "fireice_07",
+    "title": "Fire & Ice 07",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_07.webp"
+  },
+  {
+    "id": "fireice_08",
+    "title": "Fire & Ice 08",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_08.webp"
+  },
+  {
+    "id": "fireice_09",
+    "title": "Fire & Ice 09",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_09.webp"
+  },
+  {
+    "id": "fireice_10",
+    "title": "Fire & Ice 10",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_10.webp"
+  },
+  {
+    "id": "fireice_11",
+    "title": "Fire & Ice 11",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_11.webp"
+  },
+  {
+    "id": "fireice_12",
+    "title": "Fire & Ice 12",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_12.webp"
+  },
+  {
+    "id": "fireice_13",
+    "title": "Fire & Ice 13",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_13.webp"
+  },
+  {
+    "id": "fireice_14",
+    "title": "Fire & Ice 14",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_14.webp"
+  },
+  {
+    "id": "fireice_15",
+    "title": "Fire & Ice 15",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_15.webp"
+  },
+  {
+    "id": "fireice_16",
+    "title": "Fire & Ice 16",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_16.webp"
+  },
+  {
+    "id": "fireice_17",
+    "title": "Fire & Ice 17",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_17.webp"
+  },
+  {
+    "id": "fireice_18",
+    "title": "Fire & Ice 18",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_18.webp"
+  },
+  {
+    "id": "fireice_19",
+    "title": "Fire & Ice 19",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_19.webp"
+  },
+  {
+    "id": "fireice_20",
+    "title": "Fire & Ice 20",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_20.webp"
+  },
+  {
+    "id": "fireice_21",
+    "title": "Fire & Ice 21",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_21.webp"
+  },
+  {
+    "id": "fireice_22",
+    "title": "Fire & Ice 22",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_22.webp"
+  },
+  {
+    "id": "fireice_23",
+    "title": "Fire & Ice 23",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_23.webp"
+  },
+  {
+    "id": "fireice_24",
+    "title": "Fire & Ice 24",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_24.webp"
+  },
+  {
+    "id": "fireice_25",
+    "title": "Fire & Ice 25",
+    "category": "fireice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/fireice_25.webp"
+  },
+  {
+    "id": "wp_07",
+    "title": "Cyan-Magenta Nebula",
+    "category": "galaxy",
+    "isNew": false,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_07.webp"
+  },
+  {
+    "id": "galaxy_01",
+    "title": "Space Galaxy 01",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_01.webp"
+  },
+  {
+    "id": "galaxy_02",
+    "title": "Space Galaxy 02",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_02.webp"
+  },
+  {
+    "id": "galaxy_03",
+    "title": "Space Galaxy 03",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_03.webp"
+  },
+  {
+    "id": "galaxy_04",
+    "title": "Space Galaxy 04",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_04.webp"
+  },
+  {
+    "id": "galaxy_05",
+    "title": "Space Galaxy 05",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_05.webp"
+  },
+  {
+    "id": "galaxy_06",
+    "title": "Space Galaxy 06",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_06.webp"
+  },
+  {
+    "id": "galaxy_07",
+    "title": "Space Galaxy 07",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_07.webp"
+  },
+  {
+    "id": "galaxy_08",
+    "title": "Space Galaxy 08",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_08.webp"
+  },
+  {
+    "id": "galaxy_09",
+    "title": "Space Galaxy 09",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_09.webp"
+  },
+  {
+    "id": "galaxy_10",
+    "title": "Space Galaxy 10",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_10.webp"
+  },
+  {
+    "id": "galaxy_11",
+    "title": "Space Galaxy 11",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_11.webp"
+  },
+  {
+    "id": "galaxy_12",
+    "title": "Space Galaxy 12",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_12.webp"
+  },
+  {
+    "id": "galaxy_13",
+    "title": "Space Galaxy 13",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_13.webp"
+  },
+  {
+    "id": "galaxy_14",
+    "title": "Space Galaxy 14",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_14.webp"
+  },
+  {
+    "id": "galaxy_15",
+    "title": "Space Galaxy 15",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_15.webp"
+  },
+  {
+    "id": "galaxy_16",
+    "title": "Space Galaxy 16",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_16.webp"
+  },
+  {
+    "id": "galaxy_17",
+    "title": "Space Galaxy 17",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_17.webp"
+  },
+  {
+    "id": "galaxy_18",
+    "title": "Space Galaxy 18",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_18.webp"
+  },
+  {
+    "id": "galaxy_19",
+    "title": "Space Galaxy 19",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_19.webp"
+  },
+  {
+    "id": "galaxy_20",
+    "title": "Space Galaxy 20",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_20.webp"
+  },
+  {
+    "id": "galaxy_21",
+    "title": "Space Galaxy 21",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_21.webp"
+  },
+  {
+    "id": "galaxy_22",
+    "title": "Space Galaxy 22",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_22.webp"
+  },
+  {
+    "id": "galaxy_23",
+    "title": "Space Galaxy 23",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_23.webp"
+  },
+  {
+    "id": "galaxy_24",
+    "title": "Space Galaxy 24",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_24.webp"
+  },
+  {
+    "id": "galaxy_25",
+    "title": "Space Galaxy 25",
+    "category": "galaxy",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/galaxy_25.webp"
+  },
+  {
+    "id": "wp_09",
+    "title": "Quantum AI Core",
+    "category": "mecha",
+    "isNew": false,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_09.webp"
+  },
+  {
+    "id": "wp_19",
+    "title": "Heavy Assault Titan",
+    "category": "mecha",
+    "isNew": false,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_19.webp"
+  },
+  {
+    "id": "wp_23",
+    "title": "Chrome Android Neural",
+    "category": "mecha",
+    "isNew": false,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_23.webp"
+  },
+  {
+    "id": "mecha_01",
+    "title": "Mecha Robot 01",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_01.webp"
+  },
+  {
+    "id": "mecha_02",
+    "title": "Mecha Robot 02",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_02.webp"
+  },
+  {
+    "id": "mecha_03",
+    "title": "Mecha Robot 03",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_03.webp"
+  },
+  {
+    "id": "mecha_04",
+    "title": "Mecha Robot 04",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_04.webp"
+  },
+  {
+    "id": "mecha_05",
+    "title": "Mecha Robot 05",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_05.webp"
+  },
+  {
+    "id": "mecha_06",
+    "title": "Mecha Robot 06",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_06.webp"
+  },
+  {
+    "id": "mecha_07",
+    "title": "Mecha Robot 07",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_07.webp"
+  },
+  {
+    "id": "mecha_08",
+    "title": "Mecha Robot 08",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_08.webp"
+  },
+  {
+    "id": "mecha_09",
+    "title": "Mecha Robot 09",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_09.webp"
+  },
+  {
+    "id": "mecha_10",
+    "title": "Mecha Robot 10",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_10.webp"
+  },
+  {
+    "id": "mecha_11",
+    "title": "Mecha Robot 11",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_11.webp"
+  },
+  {
+    "id": "mecha_12",
+    "title": "Mecha Robot 12",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_12.webp"
+  },
+  {
+    "id": "mecha_13",
+    "title": "Mecha Robot 13",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_13.webp"
+  },
+  {
+    "id": "mecha_14",
+    "title": "Mecha Robot 14",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_14.webp"
+  },
+  {
+    "id": "mecha_15",
+    "title": "Mecha Robot 15",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_15.webp"
+  },
+  {
+    "id": "mecha_16",
+    "title": "Mecha Robot 16",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_16.webp"
+  },
+  {
+    "id": "mecha_17",
+    "title": "Mecha Robot 17",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_17.webp"
+  },
+  {
+    "id": "mecha_18",
+    "title": "Mecha Robot 18",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_18.webp"
+  },
+  {
+    "id": "mecha_19",
+    "title": "Mecha Robot 19",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_19.webp"
+  },
+  {
+    "id": "mecha_20",
+    "title": "Mecha Robot 20",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_20.webp"
+  },
+  {
+    "id": "mecha_21",
+    "title": "Mecha Robot 21",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_21.webp"
+  },
+  {
+    "id": "mecha_22",
+    "title": "Mecha Robot 22",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_22.webp"
+  },
+  {
+    "id": "mecha_23",
+    "title": "Mecha Robot 23",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_23.webp"
+  },
+  {
+    "id": "mecha_24",
+    "title": "Mecha Robot 24",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_24.webp"
+  },
+  {
+    "id": "mecha_25",
+    "title": "Mecha Robot 25",
+    "category": "mecha",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/mecha_25.webp"
+  },
+  {
+    "id": "wp_13",
+    "title": "Chromatic Cyber Glitch",
+    "category": "abstract",
+    "isNew": false,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_13.webp"
+  },
+  {
+    "id": "wp_16",
+    "title": "Liquid Glass Ribbons",
+    "category": "abstract",
+    "isNew": false,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_16.webp"
+  },
+  {
+    "id": "abstract_01",
+    "title": "Abstract Neon 01",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_01.webp"
+  },
+  {
+    "id": "abstract_02",
+    "title": "Abstract Neon 02",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_02.webp"
+  },
+  {
+    "id": "abstract_03",
+    "title": "Abstract Neon 03",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_03.webp"
+  },
+  {
+    "id": "abstract_04",
+    "title": "Abstract Neon 04",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_04.webp"
+  },
+  {
+    "id": "abstract_05",
+    "title": "Abstract Neon 05",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_05.webp"
+  },
+  {
+    "id": "abstract_06",
+    "title": "Abstract Neon 06",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_06.webp"
+  },
+  {
+    "id": "abstract_07",
+    "title": "Abstract Neon 07",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_07.webp"
+  },
+  {
+    "id": "abstract_08",
+    "title": "Abstract Neon 08",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_08.webp"
+  },
+  {
+    "id": "abstract_09",
+    "title": "Abstract Neon 09",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_09.webp"
+  },
+  {
+    "id": "abstract_10",
+    "title": "Abstract Neon 10",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_10.webp"
+  },
+  {
+    "id": "abstract_11",
+    "title": "Abstract Neon 11",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_11.webp"
+  },
+  {
+    "id": "abstract_12",
+    "title": "Abstract Neon 12",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_12.webp"
+  },
+  {
+    "id": "abstract_13",
+    "title": "Abstract Neon 13",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_13.webp"
+  },
+  {
+    "id": "abstract_14",
+    "title": "Abstract Neon 14",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_14.webp"
+  },
+  {
+    "id": "abstract_15",
+    "title": "Abstract Neon 15",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_15.webp"
+  },
+  {
+    "id": "abstract_16",
+    "title": "Abstract Neon 16",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_16.webp"
+  },
+  {
+    "id": "abstract_17",
+    "title": "Abstract Neon 17",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_17.webp"
+  },
+  {
+    "id": "abstract_18",
+    "title": "Abstract Neon 18",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_18.webp"
+  },
+  {
+    "id": "abstract_19",
+    "title": "Abstract Neon 19",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_19.webp"
+  },
+  {
+    "id": "abstract_20",
+    "title": "Abstract Neon 20",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_20.webp"
+  },
+  {
+    "id": "abstract_21",
+    "title": "Abstract Neon 21",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_21.webp"
+  },
+  {
+    "id": "abstract_22",
+    "title": "Abstract Neon 22",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_22.webp"
+  },
+  {
+    "id": "abstract_23",
+    "title": "Abstract Neon 23",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_23.webp"
+  },
+  {
+    "id": "abstract_24",
+    "title": "Abstract Neon 24",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_24.webp"
+  },
+  {
+    "id": "abstract_25",
+    "title": "Abstract Neon 25",
+    "category": "abstract",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/abstract_25.webp"
+  },
+  {
+    "id": "wp_21",
+    "title": "Plasma Blade Sentinel",
+    "category": "anime_warrior",
+    "isNew": false,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_21.webp"
+  },
+  {
+    "id": "anime_warrior_01",
+    "title": "Anime Warrior 01",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_01.webp"
+  },
+  {
+    "id": "anime_warrior_02",
+    "title": "Anime Warrior 02",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_02.webp"
+  },
+  {
+    "id": "anime_warrior_03",
+    "title": "Anime Warrior 03",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_03.webp"
+  },
+  {
+    "id": "anime_warrior_04",
+    "title": "Anime Warrior 04",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_04.webp"
+  },
+  {
+    "id": "anime_warrior_05",
+    "title": "Anime Warrior 05",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_05.webp"
+  },
+  {
+    "id": "anime_warrior_06",
+    "title": "Anime Warrior 06",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_06.webp"
+  },
+  {
+    "id": "anime_warrior_07",
+    "title": "Anime Warrior 07",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_07.webp"
+  },
+  {
+    "id": "anime_warrior_08",
+    "title": "Anime Warrior 08",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_08.webp"
+  },
+  {
+    "id": "anime_warrior_09",
+    "title": "Anime Warrior 09",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_09.webp"
+  },
+  {
+    "id": "anime_warrior_10",
+    "title": "Anime Warrior 10",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_10.webp"
+  },
+  {
+    "id": "anime_warrior_11",
+    "title": "Anime Warrior 11",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_11.webp"
+  },
+  {
+    "id": "anime_warrior_12",
+    "title": "Anime Warrior 12",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_12.webp"
+  },
+  {
+    "id": "anime_warrior_13",
+    "title": "Anime Warrior 13",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_13.webp"
+  },
+  {
+    "id": "anime_warrior_14",
+    "title": "Anime Warrior 14",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_14.webp"
+  },
+  {
+    "id": "anime_warrior_15",
+    "title": "Anime Warrior 15",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_15.webp"
+  },
+  {
+    "id": "anime_warrior_16",
+    "title": "Anime Warrior 16",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_16.webp"
+  },
+  {
+    "id": "anime_warrior_17",
+    "title": "Anime Warrior 17",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_17.webp"
+  },
+  {
+    "id": "anime_warrior_18",
+    "title": "Anime Warrior 18",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_18.webp"
+  },
+  {
+    "id": "anime_warrior_19",
+    "title": "Anime Warrior 19",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_19.webp"
+  },
+  {
+    "id": "anime_warrior_20",
+    "title": "Anime Warrior 20",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_20.webp"
+  },
+  {
+    "id": "anime_warrior_21",
+    "title": "Anime Warrior 21",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_21.webp"
+  },
+  {
+    "id": "anime_warrior_22",
+    "title": "Anime Warrior 22",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_22.webp"
+  },
+  {
+    "id": "anime_warrior_23",
+    "title": "Anime Warrior 23",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_23.webp"
+  },
+  {
+    "id": "anime_warrior_24",
+    "title": "Anime Warrior 24",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_24.webp"
+  },
+  {
+    "id": "anime_warrior_25",
+    "title": "Anime Warrior 25",
+    "category": "anime_warrior",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/anime_warrior_25.webp"
+  },
+  {
+    "id": "wp_04",
+    "title": "Midnight Cyber Hypercar",
+    "category": "sportscar",
+    "isNew": false,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_04.webp"
+  },
+  {
+    "id": "wp_20",
+    "title": "Ultraviolet Drift Coupe",
+    "category": "sportscar",
+    "isNew": false,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_20.webp"
+  },
+  {
+    "id": "sportscar_01",
+    "title": "Sports Car 01",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_01.webp"
+  },
+  {
+    "id": "sportscar_02",
+    "title": "Sports Car 02",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_02.webp"
+  },
+  {
+    "id": "sportscar_03",
+    "title": "Sports Car 03",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_03.webp"
+  },
+  {
+    "id": "sportscar_04",
+    "title": "Sports Car 04",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_04.webp"
+  },
+  {
+    "id": "sportscar_05",
+    "title": "Sports Car 05",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_05.webp"
+  },
+  {
+    "id": "sportscar_06",
+    "title": "Sports Car 06",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_06.webp"
+  },
+  {
+    "id": "sportscar_07",
+    "title": "Sports Car 07",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_07.webp"
+  },
+  {
+    "id": "sportscar_08",
+    "title": "Sports Car 08",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_08.webp"
+  },
+  {
+    "id": "sportscar_09",
+    "title": "Sports Car 09",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_09.webp"
+  },
+  {
+    "id": "sportscar_10",
+    "title": "Sports Car 10",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_10.webp"
+  },
+  {
+    "id": "sportscar_11",
+    "title": "Sports Car 11",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_11.webp"
+  },
+  {
+    "id": "sportscar_12",
+    "title": "Sports Car 12",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_12.webp"
+  },
+  {
+    "id": "sportscar_13",
+    "title": "Sports Car 13",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_13.webp"
+  },
+  {
+    "id": "sportscar_14",
+    "title": "Sports Car 14",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_14.webp"
+  },
+  {
+    "id": "sportscar_15",
+    "title": "Sports Car 15",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_15.webp"
+  },
+  {
+    "id": "sportscar_16",
+    "title": "Sports Car 16",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_16.webp"
+  },
+  {
+    "id": "sportscar_17",
+    "title": "Sports Car 17",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_17.webp"
+  },
+  {
+    "id": "sportscar_18",
+    "title": "Sports Car 18",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_18.webp"
+  },
+  {
+    "id": "sportscar_19",
+    "title": "Sports Car 19",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_19.webp"
+  },
+  {
+    "id": "sportscar_20",
+    "title": "Sports Car 20",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_20.webp"
+  },
+  {
+    "id": "sportscar_21",
+    "title": "Sports Car 21",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_21.webp"
+  },
+  {
+    "id": "sportscar_22",
+    "title": "Sports Car 22",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_22.webp"
+  },
+  {
+    "id": "sportscar_23",
+    "title": "Sports Car 23",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_23.webp"
+  },
+  {
+    "id": "sportscar_24",
+    "title": "Sports Car 24",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_24.webp"
+  },
+  {
+    "id": "sportscar_25",
+    "title": "Sports Car 25",
+    "category": "sportscar",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/sportscar_25.webp"
+  },
+  {
+    "id": "skull_01",
+    "title": "Dark Skull 01",
+    "category": "skull",
+    "isNew": true,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_01.webp"
+  },
+  {
+    "id": "skull_02",
+    "title": "Dark Skull 02",
+    "category": "skull",
+    "isNew": true,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_02.webp"
+  },
+  {
+    "id": "skull_03",
+    "title": "Dark Skull 03",
+    "category": "skull",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_03.webp"
+  },
+  {
+    "id": "skull_04",
+    "title": "Dark Skull 04",
+    "category": "skull",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_04.webp"
+  },
+  {
+    "id": "skull_05",
+    "title": "Dark Skull 05",
+    "category": "skull",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_05.webp"
+  },
+  {
+    "id": "skull_06",
+    "title": "Dark Skull 06",
+    "category": "skull",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_06.webp"
+  },
+  {
+    "id": "skull_07",
+    "title": "Dark Skull 07",
+    "category": "skull",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_07.webp"
+  },
+  {
+    "id": "skull_08",
+    "title": "Dark Skull 08",
+    "category": "skull",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_08.webp"
+  },
+  {
+    "id": "skull_09",
+    "title": "Dark Skull 09",
+    "category": "skull",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_09.webp"
+  },
+  {
+    "id": "skull_10",
+    "title": "Dark Skull 10",
+    "category": "skull",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_10.webp"
+  },
+  {
+    "id": "skull_11",
+    "title": "Dark Skull 11",
+    "category": "skull",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_11.webp"
+  },
+  {
+    "id": "skull_12",
+    "title": "Dark Skull 12",
+    "category": "skull",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_12.webp"
+  },
+  {
+    "id": "skull_13",
+    "title": "Dark Skull 13",
+    "category": "skull",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_13.webp"
+  },
+  {
+    "id": "skull_14",
+    "title": "Dark Skull 14",
+    "category": "skull",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_14.webp"
+  },
+  {
+    "id": "skull_15",
+    "title": "Dark Skull 15",
+    "category": "skull",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_15.webp"
+  },
+  {
+    "id": "skull_16",
+    "title": "Dark Skull 16",
+    "category": "skull",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_16.webp"
+  },
+  {
+    "id": "skull_17",
+    "title": "Dark Skull 17",
+    "category": "skull",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_17.webp"
+  },
+  {
+    "id": "skull_18",
+    "title": "Dark Skull 18",
+    "category": "skull",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_18.webp"
+  },
+  {
+    "id": "skull_19",
+    "title": "Dark Skull 19",
+    "category": "skull",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_19.webp"
+  },
+  {
+    "id": "skull_20",
+    "title": "Dark Skull 20",
+    "category": "skull",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_20.webp"
+  },
+  {
+    "id": "skull_21",
+    "title": "Dark Skull 21",
+    "category": "skull",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_21.webp"
+  },
+  {
+    "id": "skull_22",
+    "title": "Dark Skull 22",
+    "category": "skull",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_22.webp"
+  },
+  {
+    "id": "skull_23",
+    "title": "Dark Skull 23",
+    "category": "skull",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_23.webp"
+  },
+  {
+    "id": "skull_24",
+    "title": "Dark Skull 24",
+    "category": "skull",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_24.webp"
+  },
+  {
+    "id": "skull_25",
+    "title": "Dark Skull 25",
+    "category": "skull",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/skull_25.webp"
+  },
+  {
+    "id": "dragon_01",
+    "title": "Neon Dragon 01",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_01.webp"
+  },
+  {
+    "id": "dragon_02",
+    "title": "Neon Dragon 02",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_02.webp"
+  },
+  {
+    "id": "dragon_03",
+    "title": "Neon Dragon 03",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_03.webp"
+  },
+  {
+    "id": "dragon_04",
+    "title": "Neon Dragon 04",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_04.webp"
+  },
+  {
+    "id": "dragon_05",
+    "title": "Neon Dragon 05",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_05.webp"
+  },
+  {
+    "id": "dragon_06",
+    "title": "Neon Dragon 06",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_06.webp"
+  },
+  {
+    "id": "dragon_07",
+    "title": "Neon Dragon 07",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_07.webp"
+  },
+  {
+    "id": "dragon_08",
+    "title": "Neon Dragon 08",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_08.webp"
+  },
+  {
+    "id": "dragon_09",
+    "title": "Neon Dragon 09",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_09.webp"
+  },
+  {
+    "id": "dragon_10",
+    "title": "Neon Dragon 10",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_10.webp"
+  },
+  {
+    "id": "dragon_11",
+    "title": "Neon Dragon 11",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_11.webp"
+  },
+  {
+    "id": "dragon_12",
+    "title": "Neon Dragon 12",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_12.webp"
+  },
+  {
+    "id": "dragon_13",
+    "title": "Neon Dragon 13",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_13.webp"
+  },
+  {
+    "id": "dragon_14",
+    "title": "Neon Dragon 14",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_14.webp"
+  },
+  {
+    "id": "dragon_15",
+    "title": "Neon Dragon 15",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_15.webp"
+  },
+  {
+    "id": "dragon_16",
+    "title": "Neon Dragon 16",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_16.webp"
+  },
+  {
+    "id": "dragon_17",
+    "title": "Neon Dragon 17",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_17.webp"
+  },
+  {
+    "id": "dragon_18",
+    "title": "Neon Dragon 18",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_18.webp"
+  },
+  {
+    "id": "dragon_19",
+    "title": "Neon Dragon 19",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_19.webp"
+  },
+  {
+    "id": "dragon_20",
+    "title": "Neon Dragon 20",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_20.webp"
+  },
+  {
+    "id": "dragon_21",
+    "title": "Neon Dragon 21",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_21.webp"
+  },
+  {
+    "id": "dragon_22",
+    "title": "Neon Dragon 22",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_22.webp"
+  },
+  {
+    "id": "dragon_23",
+    "title": "Neon Dragon 23",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_23.webp"
+  },
+  {
+    "id": "dragon_24",
+    "title": "Neon Dragon 24",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_24.webp"
+  },
+  {
+    "id": "dragon_25",
+    "title": "Neon Dragon 25",
+    "category": "dragon",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/dragon_25.webp"
+  },
+  {
+    "id": "wolf_01",
+    "title": "Neon Beasts 01",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_01.webp"
+  },
+  {
+    "id": "wolf_02",
+    "title": "Neon Beasts 02",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_02.webp"
+  },
+  {
+    "id": "wolf_03",
+    "title": "Neon Beasts 03",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_03.webp"
+  },
+  {
+    "id": "wolf_04",
+    "title": "Neon Beasts 04",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_04.webp"
+  },
+  {
+    "id": "wolf_05",
+    "title": "Neon Beasts 05",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_05.webp"
+  },
+  {
+    "id": "wolf_06",
+    "title": "Neon Beasts 06",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_06.webp"
+  },
+  {
+    "id": "wolf_07",
+    "title": "Neon Beasts 07",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_07.webp"
+  },
+  {
+    "id": "wolf_08",
+    "title": "Neon Beasts 08",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_08.webp"
+  },
+  {
+    "id": "wolf_09",
+    "title": "Neon Beasts 09",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_09.webp"
+  },
+  {
+    "id": "wolf_10",
+    "title": "Neon Beasts 10",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_10.webp"
+  },
+  {
+    "id": "wolf_11",
+    "title": "Neon Beasts 11",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_11.webp"
+  },
+  {
+    "id": "wolf_12",
+    "title": "Neon Beasts 12",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_12.webp"
+  },
+  {
+    "id": "wolf_13",
+    "title": "Neon Beasts 13",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_13.webp"
+  },
+  {
+    "id": "wolf_14",
+    "title": "Neon Beasts 14",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_14.webp"
+  },
+  {
+    "id": "wolf_15",
+    "title": "Neon Beasts 15",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_15.webp"
+  },
+  {
+    "id": "wolf_16",
+    "title": "Neon Beasts 16",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_16.webp"
+  },
+  {
+    "id": "wolf_17",
+    "title": "Neon Beasts 17",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_17.webp"
+  },
+  {
+    "id": "wolf_18",
+    "title": "Neon Beasts 18",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_18.webp"
+  },
+  {
+    "id": "wolf_19",
+    "title": "Neon Beasts 19",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_19.webp"
+  },
+  {
+    "id": "wolf_20",
+    "title": "Neon Beasts 20",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_20.webp"
+  },
+  {
+    "id": "wolf_21",
+    "title": "Neon Beasts 21",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_21.webp"
+  },
+  {
+    "id": "wolf_22",
+    "title": "Neon Beasts 22",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_22.webp"
+  },
+  {
+    "id": "wolf_23",
+    "title": "Neon Beasts 23",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_23.webp"
+  },
+  {
+    "id": "wolf_24",
+    "title": "Neon Beasts 24",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_24.webp"
+  },
+  {
+    "id": "wolf_25",
+    "title": "Neon Beasts 25",
+    "category": "wolf",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wolf_25.webp"
+  },
+  {
+    "id": "wp_03",
+    "title": "Cyber Samurai Mech",
+    "category": "samurai",
+    "isNew": false,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_03.webp"
+  },
+  {
+    "id": "samurai_01",
+    "title": "Cyber Samurai 01",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_01.webp"
+  },
+  {
+    "id": "samurai_02",
+    "title": "Cyber Samurai 02",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_02.webp"
+  },
+  {
+    "id": "samurai_03",
+    "title": "Cyber Samurai 03",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_03.webp"
+  },
+  {
+    "id": "samurai_04",
+    "title": "Cyber Samurai 04",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_04.webp"
+  },
+  {
+    "id": "samurai_05",
+    "title": "Cyber Samurai 05",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_05.webp"
+  },
+  {
+    "id": "samurai_06",
+    "title": "Cyber Samurai 06",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_06.webp"
+  },
+  {
+    "id": "samurai_07",
+    "title": "Cyber Samurai 07",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_07.webp"
+  },
+  {
+    "id": "samurai_08",
+    "title": "Cyber Samurai 08",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_08.webp"
+  },
+  {
+    "id": "samurai_09",
+    "title": "Cyber Samurai 09",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_09.webp"
+  },
+  {
+    "id": "samurai_10",
+    "title": "Cyber Samurai 10",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_10.webp"
+  },
+  {
+    "id": "samurai_11",
+    "title": "Cyber Samurai 11",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_11.webp"
+  },
+  {
+    "id": "samurai_12",
+    "title": "Cyber Samurai 12",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_12.webp"
+  },
+  {
+    "id": "samurai_13",
+    "title": "Cyber Samurai 13",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_13.webp"
+  },
+  {
+    "id": "samurai_14",
+    "title": "Cyber Samurai 14",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_14.webp"
+  },
+  {
+    "id": "samurai_15",
+    "title": "Cyber Samurai 15",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_15.webp"
+  },
+  {
+    "id": "samurai_16",
+    "title": "Cyber Samurai 16",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_16.webp"
+  },
+  {
+    "id": "samurai_17",
+    "title": "Cyber Samurai 17",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_17.webp"
+  },
+  {
+    "id": "samurai_18",
+    "title": "Cyber Samurai 18",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_18.webp"
+  },
+  {
+    "id": "samurai_19",
+    "title": "Cyber Samurai 19",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_19.webp"
+  },
+  {
+    "id": "samurai_20",
+    "title": "Cyber Samurai 20",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_20.webp"
+  },
+  {
+    "id": "samurai_21",
+    "title": "Cyber Samurai 21",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_21.webp"
+  },
+  {
+    "id": "samurai_22",
+    "title": "Cyber Samurai 22",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_22.webp"
+  },
+  {
+    "id": "samurai_23",
+    "title": "Cyber Samurai 23",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_23.webp"
+  },
+  {
+    "id": "samurai_24",
+    "title": "Cyber Samurai 24",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_24.webp"
+  },
+  {
+    "id": "samurai_25",
+    "title": "Cyber Samurai 25",
+    "category": "samurai",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/samurai_25.webp"
+  },
+  {
+    "id": "wp_11",
+    "title": "Matrix Code Corridor",
+    "category": "hacker",
+    "isNew": false,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_11.webp"
+  },
+  {
+    "id": "hacker_01",
+    "title": "Hacker Matrix 01",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_01.webp"
+  },
+  {
+    "id": "hacker_02",
+    "title": "Hacker Matrix 02",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_02.webp"
+  },
+  {
+    "id": "hacker_03",
+    "title": "Hacker Matrix 03",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_03.webp"
+  },
+  {
+    "id": "hacker_04",
+    "title": "Hacker Matrix 04",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_04.webp"
+  },
+  {
+    "id": "hacker_05",
+    "title": "Hacker Matrix 05",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_05.webp"
+  },
+  {
+    "id": "hacker_06",
+    "title": "Hacker Matrix 06",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_06.webp"
+  },
+  {
+    "id": "hacker_07",
+    "title": "Hacker Matrix 07",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_07.webp"
+  },
+  {
+    "id": "hacker_08",
+    "title": "Hacker Matrix 08",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_08.webp"
+  },
+  {
+    "id": "hacker_09",
+    "title": "Hacker Matrix 09",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_09.webp"
+  },
+  {
+    "id": "hacker_10",
+    "title": "Hacker Matrix 10",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_10.webp"
+  },
+  {
+    "id": "hacker_11",
+    "title": "Hacker Matrix 11",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_11.webp"
+  },
+  {
+    "id": "hacker_12",
+    "title": "Hacker Matrix 12",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_12.webp"
+  },
+  {
+    "id": "hacker_13",
+    "title": "Hacker Matrix 13",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_13.webp"
+  },
+  {
+    "id": "hacker_14",
+    "title": "Hacker Matrix 14",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_14.webp"
+  },
+  {
+    "id": "hacker_15",
+    "title": "Hacker Matrix 15",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_15.webp"
+  },
+  {
+    "id": "hacker_16",
+    "title": "Hacker Matrix 16",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_16.webp"
+  },
+  {
+    "id": "hacker_17",
+    "title": "Hacker Matrix 17",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_17.webp"
+  },
+  {
+    "id": "hacker_18",
+    "title": "Hacker Matrix 18",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_18.webp"
+  },
+  {
+    "id": "hacker_19",
+    "title": "Hacker Matrix 19",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_19.webp"
+  },
+  {
+    "id": "hacker_20",
+    "title": "Hacker Matrix 20",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_20.webp"
+  },
+  {
+    "id": "hacker_21",
+    "title": "Hacker Matrix 21",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_21.webp"
+  },
+  {
+    "id": "hacker_22",
+    "title": "Hacker Matrix 22",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_22.webp"
+  },
+  {
+    "id": "hacker_23",
+    "title": "Hacker Matrix 23",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_23.webp"
+  },
+  {
+    "id": "hacker_24",
+    "title": "Hacker Matrix 24",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_24.webp"
+  },
+  {
+    "id": "hacker_25",
+    "title": "Hacker Matrix 25",
+    "category": "hacker",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/hacker_25.webp"
+  },
+  {
+    "id": "wp_05",
+    "title": "Outrun Sunset Grid",
+    "category": "synthwave",
+    "isNew": false,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_05.webp"
+  },
+  {
+    "id": "wp_22",
+    "title": "Laser Pyramid Highway",
+    "category": "synthwave",
+    "isNew": false,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_22.webp"
+  },
+  {
+    "id": "synthwave_01",
+    "title": "Retro Synthwave 01",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_01.webp"
+  },
+  {
+    "id": "synthwave_02",
+    "title": "Retro Synthwave 02",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_02.webp"
+  },
+  {
+    "id": "synthwave_03",
+    "title": "Retro Synthwave 03",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_03.webp"
+  },
+  {
+    "id": "synthwave_04",
+    "title": "Retro Synthwave 04",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_04.webp"
+  },
+  {
+    "id": "synthwave_05",
+    "title": "Retro Synthwave 05",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_05.webp"
+  },
+  {
+    "id": "synthwave_06",
+    "title": "Retro Synthwave 06",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_06.webp"
+  },
+  {
+    "id": "synthwave_07",
+    "title": "Retro Synthwave 07",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_07.webp"
+  },
+  {
+    "id": "synthwave_08",
+    "title": "Retro Synthwave 08",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_08.webp"
+  },
+  {
+    "id": "synthwave_09",
+    "title": "Retro Synthwave 09",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_09.webp"
+  },
+  {
+    "id": "synthwave_10",
+    "title": "Retro Synthwave 10",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_10.webp"
+  },
+  {
+    "id": "synthwave_11",
+    "title": "Retro Synthwave 11",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_11.webp"
+  },
+  {
+    "id": "synthwave_12",
+    "title": "Retro Synthwave 12",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_12.webp"
+  },
+  {
+    "id": "synthwave_13",
+    "title": "Retro Synthwave 13",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_13.webp"
+  },
+  {
+    "id": "synthwave_14",
+    "title": "Retro Synthwave 14",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_14.webp"
+  },
+  {
+    "id": "synthwave_15",
+    "title": "Retro Synthwave 15",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_15.webp"
+  },
+  {
+    "id": "synthwave_16",
+    "title": "Retro Synthwave 16",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_16.webp"
+  },
+  {
+    "id": "synthwave_17",
+    "title": "Retro Synthwave 17",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_17.webp"
+  },
+  {
+    "id": "synthwave_18",
+    "title": "Retro Synthwave 18",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_18.webp"
+  },
+  {
+    "id": "synthwave_19",
+    "title": "Retro Synthwave 19",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_19.webp"
+  },
+  {
+    "id": "synthwave_20",
+    "title": "Retro Synthwave 20",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_20.webp"
+  },
+  {
+    "id": "synthwave_21",
+    "title": "Retro Synthwave 21",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_21.webp"
+  },
+  {
+    "id": "synthwave_22",
+    "title": "Retro Synthwave 22",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_22.webp"
+  },
+  {
+    "id": "synthwave_23",
+    "title": "Retro Synthwave 23",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_23.webp"
+  },
+  {
+    "id": "synthwave_24",
+    "title": "Retro Synthwave 24",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_24.webp"
+  },
+  {
+    "id": "synthwave_25",
+    "title": "Retro Synthwave 25",
+    "category": "synthwave",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/synthwave_25.webp"
+  },
+  {
+    "id": "lava_01",
+    "title": "Lava 01",
+    "category": "lava",
+    "isNew": true,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_01.webp"
+  },
+  {
+    "id": "lava_02",
+    "title": "Lava 02",
+    "category": "lava",
+    "isNew": true,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_02.webp"
+  },
+  {
+    "id": "lava_03",
+    "title": "Lava 03",
+    "category": "lava",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_03.webp"
+  },
+  {
+    "id": "lava_04",
+    "title": "Lava 04",
+    "category": "lava",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_04.webp"
+  },
+  {
+    "id": "lava_05",
+    "title": "Lava 05",
+    "category": "lava",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_05.webp"
+  },
+  {
+    "id": "lava_06",
+    "title": "Lava 06",
+    "category": "lava",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_06.webp"
+  },
+  {
+    "id": "lava_07",
+    "title": "Lava 07",
+    "category": "lava",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_07.webp"
+  },
+  {
+    "id": "lava_08",
+    "title": "Lava 08",
+    "category": "lava",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_08.webp"
+  },
+  {
+    "id": "lava_09",
+    "title": "Lava 09",
+    "category": "lava",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_09.webp"
+  },
+  {
+    "id": "lava_10",
+    "title": "Lava 10",
+    "category": "lava",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_10.webp"
+  },
+  {
+    "id": "lava_11",
+    "title": "Lava 11",
+    "category": "lava",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_11.webp"
+  },
+  {
+    "id": "lava_12",
+    "title": "Lava 12",
+    "category": "lava",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_12.webp"
+  },
+  {
+    "id": "lava_13",
+    "title": "Lava 13",
+    "category": "lava",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_13.webp"
+  },
+  {
+    "id": "lava_14",
+    "title": "Lava 14",
+    "category": "lava",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_14.webp"
+  },
+  {
+    "id": "lava_15",
+    "title": "Lava 15",
+    "category": "lava",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_15.webp"
+  },
+  {
+    "id": "lava_16",
+    "title": "Lava 16",
+    "category": "lava",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_16.webp"
+  },
+  {
+    "id": "lava_17",
+    "title": "Lava 17",
+    "category": "lava",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_17.webp"
+  },
+  {
+    "id": "lava_18",
+    "title": "Lava 18",
+    "category": "lava",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_18.webp"
+  },
+  {
+    "id": "lava_19",
+    "title": "Lava 19",
+    "category": "lava",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_19.webp"
+  },
+  {
+    "id": "lava_20",
+    "title": "Lava 20",
+    "category": "lava",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_20.webp"
+  },
+  {
+    "id": "lava_21",
+    "title": "Lava 21",
+    "category": "lava",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_21.webp"
+  },
+  {
+    "id": "lava_22",
+    "title": "Lava 22",
+    "category": "lava",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_22.webp"
+  },
+  {
+    "id": "lava_23",
+    "title": "Lava 23",
+    "category": "lava",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_23.webp"
+  },
+  {
+    "id": "lava_24",
+    "title": "Lava 24",
+    "category": "lava",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_24.webp"
+  },
+  {
+    "id": "lava_25",
+    "title": "Lava 25",
+    "category": "lava",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/lava_25.webp"
+  },
+  {
+    "id": "wp_14",
+    "title": "Sub-Zero Ice Cavern",
+    "category": "ice",
+    "isNew": false,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_14.webp"
+  },
+  {
+    "id": "ice_01",
+    "title": "Ice Crystal 01",
+    "category": "ice",
+    "isNew": true,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_01.webp"
+  },
+  {
+    "id": "ice_02",
+    "title": "Ice Crystal 02",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_02.webp"
+  },
+  {
+    "id": "ice_03",
+    "title": "Ice Crystal 03",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_03.webp"
+  },
+  {
+    "id": "ice_04",
+    "title": "Ice Crystal 04",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_04.webp"
+  },
+  {
+    "id": "ice_05",
+    "title": "Ice Crystal 05",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_05.webp"
+  },
+  {
+    "id": "ice_06",
+    "title": "Ice Crystal 06",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_06.webp"
+  },
+  {
+    "id": "ice_07",
+    "title": "Ice Crystal 07",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_07.webp"
+  },
+  {
+    "id": "ice_08",
+    "title": "Ice Crystal 08",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_08.webp"
+  },
+  {
+    "id": "ice_09",
+    "title": "Ice Crystal 09",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_09.webp"
+  },
+  {
+    "id": "ice_10",
+    "title": "Ice Crystal 10",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_10.webp"
+  },
+  {
+    "id": "ice_11",
+    "title": "Ice Crystal 11",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_11.webp"
+  },
+  {
+    "id": "ice_12",
+    "title": "Ice Crystal 12",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_12.webp"
+  },
+  {
+    "id": "ice_13",
+    "title": "Ice Crystal 13",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_13.webp"
+  },
+  {
+    "id": "ice_14",
+    "title": "Ice Crystal 14",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_14.webp"
+  },
+  {
+    "id": "ice_15",
+    "title": "Ice Crystal 15",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_15.webp"
+  },
+  {
+    "id": "ice_16",
+    "title": "Ice Crystal 16",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_16.webp"
+  },
+  {
+    "id": "ice_17",
+    "title": "Ice Crystal 17",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_17.webp"
+  },
+  {
+    "id": "ice_18",
+    "title": "Ice Crystal 18",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_18.webp"
+  },
+  {
+    "id": "ice_19",
+    "title": "Ice Crystal 19",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_19.webp"
+  },
+  {
+    "id": "ice_20",
+    "title": "Ice Crystal 20",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_20.webp"
+  },
+  {
+    "id": "ice_21",
+    "title": "Ice Crystal 21",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_21.webp"
+  },
+  {
+    "id": "ice_22",
+    "title": "Ice Crystal 22",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_22.webp"
+  },
+  {
+    "id": "ice_23",
+    "title": "Ice Crystal 23",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_23.webp"
+  },
+  {
+    "id": "ice_24",
+    "title": "Ice Crystal 24",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_24.webp"
+  },
+  {
+    "id": "ice_25",
+    "title": "Ice Crystal 25",
+    "category": "ice",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/ice_25.webp"
+  },
+  {
+    "id": "wp_08",
+    "title": "AMOLED Eclipse Horizon",
+    "category": "amoled",
+    "isNew": false,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/wp_08.webp"
+  },
+  {
+    "id": "amoled_01",
+    "title": "Minimal AMOLED 01",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_01.webp"
+  },
+  {
+    "id": "amoled_02",
+    "title": "Minimal AMOLED 02",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_02.webp"
+  },
+  {
+    "id": "amoled_03",
+    "title": "Minimal AMOLED 03",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_03.webp"
+  },
+  {
+    "id": "amoled_04",
+    "title": "Minimal AMOLED 04",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_04.webp"
+  },
+  {
+    "id": "amoled_05",
+    "title": "Minimal AMOLED 05",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_05.webp"
+  },
+  {
+    "id": "amoled_06",
+    "title": "Minimal AMOLED 06",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_06.webp"
+  },
+  {
+    "id": "amoled_07",
+    "title": "Minimal AMOLED 07",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_07.webp"
+  },
+  {
+    "id": "amoled_08",
+    "title": "Minimal AMOLED 08",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_08.webp"
+  },
+  {
+    "id": "amoled_09",
+    "title": "Minimal AMOLED 09",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_09.webp"
+  },
+  {
+    "id": "amoled_10",
+    "title": "Minimal AMOLED 10",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_10.webp"
+  },
+  {
+    "id": "amoled_11",
+    "title": "Minimal AMOLED 11",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_11.webp"
+  },
+  {
+    "id": "amoled_12",
+    "title": "Minimal AMOLED 12",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_12.webp"
+  },
+  {
+    "id": "amoled_13",
+    "title": "Minimal AMOLED 13",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_13.webp"
+  },
+  {
+    "id": "amoled_14",
+    "title": "Minimal AMOLED 14",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_14.webp"
+  },
+  {
+    "id": "amoled_15",
+    "title": "Minimal AMOLED 15",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_15.webp"
+  },
+  {
+    "id": "amoled_16",
+    "title": "Minimal AMOLED 16",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_16.webp"
+  },
+  {
+    "id": "amoled_17",
+    "title": "Minimal AMOLED 17",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_17.webp"
+  },
+  {
+    "id": "amoled_18",
+    "title": "Minimal AMOLED 18",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_18.webp"
+  },
+  {
+    "id": "amoled_19",
+    "title": "Minimal AMOLED 19",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_19.webp"
+  },
+  {
+    "id": "amoled_20",
+    "title": "Minimal AMOLED 20",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_20.webp"
+  },
+  {
+    "id": "amoled_21",
+    "title": "Minimal AMOLED 21",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_21.webp"
+  },
+  {
+    "id": "amoled_22",
+    "title": "Minimal AMOLED 22",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_22.webp"
+  },
+  {
+    "id": "amoled_23",
+    "title": "Minimal AMOLED 23",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_23.webp"
+  },
+  {
+    "id": "amoled_24",
+    "title": "Minimal AMOLED 24",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_24.webp"
+  },
+  {
+    "id": "amoled_25",
+    "title": "Minimal AMOLED 25",
+    "category": "amoled",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/amoled_25.webp"
+  },
+  {
+    "id": "gamer_girl_01",
+    "title": "Gamer Girl 01",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_01.webp"
+  },
+  {
+    "id": "gamer_girl_02",
+    "title": "Gamer Girl 02",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": true,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_02.webp"
+  },
+  {
+    "id": "gamer_girl_03",
+    "title": "Gamer Girl 03",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_03.webp"
+  },
+  {
+    "id": "gamer_girl_04",
+    "title": "Gamer Girl 04",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_04.webp"
+  },
+  {
+    "id": "gamer_girl_05",
+    "title": "Gamer Girl 05",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_05.webp"
+  },
+  {
+    "id": "gamer_girl_06",
+    "title": "Gamer Girl 06",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_06.webp"
+  },
+  {
+    "id": "gamer_girl_07",
+    "title": "Gamer Girl 07",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_07.webp"
+  },
+  {
+    "id": "gamer_girl_08",
+    "title": "Gamer Girl 08",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_08.webp"
+  },
+  {
+    "id": "gamer_girl_09",
+    "title": "Gamer Girl 09",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_09.webp"
+  },
+  {
+    "id": "gamer_girl_10",
+    "title": "Gamer Girl 10",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_10.webp"
+  },
+  {
+    "id": "gamer_girl_11",
+    "title": "Gamer Girl 11",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_11.webp"
+  },
+  {
+    "id": "gamer_girl_12",
+    "title": "Gamer Girl 12",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_12.webp"
+  },
+  {
+    "id": "gamer_girl_13",
+    "title": "Gamer Girl 13",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_13.webp"
+  },
+  {
+    "id": "gamer_girl_14",
+    "title": "Gamer Girl 14",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_14.webp"
+  },
+  {
+    "id": "gamer_girl_15",
+    "title": "Gamer Girl 15",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_15.webp"
+  },
+  {
+    "id": "gamer_girl_16",
+    "title": "Gamer Girl 16",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_16.webp"
+  },
+  {
+    "id": "gamer_girl_17",
+    "title": "Gamer Girl 17",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_17.webp"
+  },
+  {
+    "id": "gamer_girl_18",
+    "title": "Gamer Girl 18",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_18.webp"
+  },
+  {
+    "id": "gamer_girl_19",
+    "title": "Gamer Girl 19",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_19.webp"
+  },
+  {
+    "id": "gamer_girl_20",
+    "title": "Gamer Girl 20",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_20.webp"
+  },
+  {
+    "id": "gamer_girl_21",
+    "title": "Gamer Girl 21",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_21.webp"
+  },
+  {
+    "id": "gamer_girl_22",
+    "title": "Gamer Girl 22",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_22.webp"
+  },
+  {
+    "id": "gamer_girl_23",
+    "title": "Gamer Girl 23",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_23.webp"
+  },
+  {
+    "id": "gamer_girl_24",
+    "title": "Gamer Girl 24",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_24.webp"
+  },
+  {
+    "id": "gamer_girl_25",
+    "title": "Gamer Girl 25",
+    "category": "gamer_girl",
+    "isNew": true,
+    "isFree": false,
+    "remoteUrl": "https://raw.githubusercontent.com/Micky9889900/fantemp-wallpapers/main/wallpapers/gamer_girl_25.webp"
   }
 ]
